@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>나의 진열대</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&display=swap" rel="stylesheet">
+<script src="fonts.js"></script>
+<style>
+  :root {
+    --wall: #ffffff; --panel: #ffffff; --ink: #2f2b28; --muted: #8b8682;
+    --wood-top: #ad9c8b; --wood: #958473; --wood-dark: #76675a;
+    --chip: #f1eeeb; --chip-on: #6e5e50; --gold: #6e5e50;
+    --case: #3a3633; --tag: #faf3e6; --tag-ink: #6e5e50;
+    --serif: "Gowun Batang", "Nanum Myeongjo", "AppleMyungjo", serif;
+    --sans: "Pretendard", -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --wall: #1f1b17; --ink: #efe6d8; --muted: #a2937f; --panel: #2a2520;
+      --wood-top: #8f7e6e; --wood: #75665a; --wood-dark: #574b40;
+      --chip: #2e2a26; --chip-on: #cfc2b4; --gold: #cfc2b4;
+      --case: #141210; --tag: #3a332c; --tag-ink: #e6d9c8;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--wall); color: var(--ink); font-family: var(--sans); }
+  body { padding: 18px 18px 28px; }
+  .frame { background: var(--panel); border-radius: 14px; padding: 22px 24px 16px;
+           box-shadow: 0 0 0 1px rgba(0,0,0,.03), 0 2px 8px -2px rgba(0,0,0,.08); }
+  @media (max-width: 560px) { .frame { padding: 16px 12px 12px; border-radius: 10px; } }
+
+  header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 16px; margin-bottom: 18px; }
+  h1 { font-family: var(--serif); font-weight: 700; font-size: 22px; margin: 0; letter-spacing: -0.01em; }
+  .count { color: var(--muted); font-size: 13px; }
+  .switch { margin-left: auto; font-size: 12px; color: var(--muted); text-decoration: none; }
+  .switch:hover { color: var(--ink); }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; width: 100%; }
+  .chip { border: 0; background: var(--chip); color: var(--ink); font: 600 12px var(--sans); flex: none; white-space: nowrap;
+          padding: 5px 11px; border-radius: 999px; cursor: pointer; transition: background .15s, color .15s; }
+  .chip[aria-pressed="true"] { background: var(--chip-on); color: var(--wall); }
+  .chip .num { margin-left: 5px; font-weight: 500; opacity: .55; }
+  .chip.zero { opacity: .4; cursor: default; }
+
+  .group { margin-bottom: 30px; }
+  .year { display: flex; align-items: baseline; gap: 8px; margin: 0 0 20px 2px; }
+  .year h2 { font: 700 16px var(--serif); margin: 0; }
+  .year span { font-size: 12px; color: var(--muted); }
+
+  /* 진열 선반: 케이스가 정면을 보고 서 있음 */
+  .rack { position: relative; display: flex; align-items: flex-end; gap: 6px; padding: 0 14px; margin-bottom: 40px; }
+  .group .rack:last-of-type { margin-bottom: 30px; }
+  .plank { position: absolute; left: 0; right: 0; bottom: -9px; height: 9px; border-radius: 2px;
+           background: linear-gradient(var(--wood-top), var(--wood) 35%, var(--wood-dark));
+           box-shadow: 0 8px 14px -6px rgba(0,0,0,.35); }
+  /* 월 가격표 태그: 그 달 첫 케이스 아래 선반 앞면 */
+  .tag { position: absolute; top: 7px; transform: translateX(-2px); background: var(--tag); color: var(--tag-ink);
+         font: 700 10px/1 var(--sans); padding: 3px 6px 3px 9px; border-radius: 0 3px 3px 0; white-space: nowrap;
+         box-shadow: 0 1px 2px rgba(0,0,0,.15); }
+  .tag::before { content: ""; position: absolute; left: 3px; top: 50%; width: 3px; height: 3px; margin-top: -1.5px;
+                 border-radius: 50%; background: var(--tag-ink); opacity: .7; }
+
+  .case { position: relative; flex: none; display: block; width: var(--w); aspect-ratio: 2/3; padding: 3px;
+          background: var(--case); border-radius: 3px; text-decoration: none; color: inherit;
+          box-shadow: 0 1px 2px rgba(0,0,0,.25); transition: transform .18s ease, opacity .18s, box-shadow .18s; }
+  .case img, .case .fake { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 1px; }
+  .case .fake { display: flex; align-items: flex-end; padding: 6px; background: var(--chip); color: var(--ink);
+                font: 700 11px/1.3 var(--serif); word-break: keep-all; }
+  .case:hover { transform: translateY(-6px); box-shadow: 0 10px 16px -8px rgba(0,0,0,.45); }
+  .case .ribbon { position: absolute; top: -3px; right: 8px; width: 9px; height: 18px; background: #c0533f;
+                  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 75%, 0 100%); }
+
+  /* 별점·종류 강조 */
+  .stars-row { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 0 6px; }
+  .best { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px 4px 8px; border: 0; border-radius: 999px;
+          background: var(--chip); color: var(--ink); font: 600 12px var(--sans); cursor: pointer; transition: background .15s, color .15s; }
+  .best .stars { color: var(--gold); letter-spacing: 1px; font-size: 11px; }
+  .best .stars i { font-style: normal; opacity: .3; }
+  .best:hover, .best:focus-visible, .best[aria-pressed="true"] { background: var(--chip-on); color: var(--wall); outline: none; }
+  .best:hover .stars, .best:focus-visible .stars, .best[aria-pressed="true"] .stars { color: var(--wall); }
+  .group.lift .case.hit { transform: translateY(-14px); box-shadow: 0 12px 18px -8px rgba(0,0,0,.45); }
+  .group.lift .case:not(.hit) { opacity: .72; }
+
+  footer { margin-top: 8px; font-size: 11px; color: var(--muted); line-height: 1.5; }
+  footer a { color: inherit; }
+  .empty-msg { color: var(--muted); font-size: 14px; padding: 40px 0; text-align: center; }
+</style>
+</head>
+<body>
+<div class="frame">
+<header>
+  <h1 id="title">나의 진열대</h1>
+  <span class="count" id="count"></span>
+  <a class="switch" href="./">책장 보기 →</a>
+  <span id="fontslot"></span>
+  <div class="chips" id="chips"></div>
+</header>
+<main id="racks"></main>
+<footer>포스터 제공: <a href="https://www.themoviedb.org" target="_blank" rel="noopener">TMDB</a> ·
+  <a href="https://www.kmdb.or.kr" target="_blank" rel="noopener">KMDb</a><br>
+  This product uses the TMDB API but is not endorsed or certified by TMDB.</footer>
+</div>
+
+<script>
+let DATA = { videos: [] }, kind = null; // kind: 클릭해 고정한 종류
+const starsOf = (v) => ((v.rating || "").match(/★/g) || []).length;
+const monthOf = (v) => (v.finished ? +v.finished.slice(5, 7) : 0);
+
+function lift(sec, pred) {
+  sec.classList.toggle("lift", !!pred);
+  sec.querySelectorAll(".case").forEach((el) => el.classList.toggle("hit", !!pred && pred(el)));
+}
+const byKind = (t) => (t ? (el) => el.dataset.type === t : null);
+function showKind(t) {
+  document.querySelectorAll("#chips .chip").forEach((c) => c.setAttribute("aria-pressed", c.dataset.t === t));
+  document.querySelectorAll(".group").forEach((sec) => {
+    sec.querySelectorAll(".best").forEach((x) => x.setAttribute("aria-pressed", "false"));
+    lift(sec, byKind(t));
+  });
+}
+
+function groupVideos(list) {
+  const groups = [];
+  const watching = list.filter((v) => v.watching);
+  if (watching.length) groups.push({ label: "보는 중", items: watching, watching: true });
+  const years = {};
+  for (const v of list.filter((v) => !v.watching)) (years[v.finished ? v.finished.slice(0, 4) : "날짜 없음"] ||= []).push(v);
+  Object.keys(years).sort((a, b) => (a === "날짜 없음" ? 1 : b === "날짜 없음" ? -1 : b - a))
+    .forEach((y) => groups.push({ label: y, items: years[y].sort((a, b) => (a.finished || "").localeCompare(b.finished || "")) }));
+  return groups;
+}
+
+function caseEl(v) {
+  const a = document.createElement("a");
+  a.className = "case"; a.href = v.url || "#"; a.target = "_blank"; a.rel = "noopener";
+  a.dataset.type = v.type; a.dataset.stars = starsOf(v);
+  a.title = [v.title, v.type, v.watching ? "보는 중" : v.finished, v.rating].filter(Boolean).join(" · ");
+  const fake = () => { const d = document.createElement("div"); d.className = "fake"; d.textContent = v.title; return d; };
+  if (v.cover) {
+    const img = new Image(); img.src = v.cover; img.alt = v.title; img.loading = "lazy";
+    img.onerror = () => img.replaceWith(fake()); a.append(img);
+  } else a.append(fake());
+  if (v.watching) { const r = document.createElement("span"); r.className = "ribbon"; a.append(r); }
+  return a;
+}
+
+function render() {
+  const wrap = document.getElementById("racks");
+  const list = DATA.videos;
+  document.getElementById("count").textContent = `${list.length}편`;
+  wrap.innerHTML = "";
+  if (!list.length) { wrap.innerHTML = `<p class="empty-msg">아직 진열된 작품이 없어요.</p>`; return; }
+
+  const narrow = innerWidth < 560;
+  const W = narrow ? 50 : 62, GAP = 6;
+  const inner = wrap.clientWidth - 28;
+  const perRow = Math.max(1, Math.floor((inner + GAP) / (W + GAP)));
+
+  for (const g of groupVideos(list)) {
+    const sec = document.createElement("section");
+    sec.className = "group";
+    sec.innerHTML = `<div class="year"><h2></h2><span>${g.items.length}편</span></div>`;
+    sec.querySelector("h2").textContent = g.label;
+
+    for (let i = 0; i < g.items.length; i += perRow) {
+      const rack = document.createElement("div");
+      rack.className = "rack";
+      rack.style.setProperty("--w", `${W}px`);
+      const plank = document.createElement("div"); plank.className = "plank";
+      const rowItems = g.items.slice(i, i + perRow);
+      rowItems.forEach((v, j) => {
+        rack.append(caseEl(v));
+        // 연도 선반에서 그 달 첫 작품 아래에 월 태그
+        const prev = g.items[i + j - 1];
+        if (!g.watching && v.finished && (!prev || monthOf(prev) !== monthOf(v))) {
+          const tag = document.createElement("span");
+          tag.className = "tag"; tag.textContent = `${monthOf(v)}월`;
+          tag.style.left = `${14 + j * (W + GAP)}px`;
+          plank.append(tag);
+        }
+      });
+      rack.append(plank);
+      sec.append(rack);
+    }
+
+    // 별점 배지 (보는 중 선반 제외)
+    const levels = g.watching ? [] : [5, 4, 3, 2, 1].filter((n) => g.items.some((v) => starsOf(v) === n));
+    if (levels.length) {
+      const bar = document.createElement("div"); bar.className = "stars-row";
+      let pinned = 0;
+      const show = (n) => {
+        lift(sec, n ? (el) => +el.dataset.stars === n : byKind(kind));
+        bar.querySelectorAll(".best").forEach((x) => x.setAttribute("aria-pressed", +x.dataset.n === n));
+      };
+      for (const n of levels) {
+        const cnt = g.items.filter((v) => starsOf(v) === n).length;
+        const btn = document.createElement("button");
+        btn.className = "best"; btn.dataset.n = n; btn.setAttribute("aria-pressed", "false");
+        btn.setAttribute("aria-label", `별점 ${n}점 ${cnt}편`);
+        btn.innerHTML = `<span class="stars">${"★".repeat(n)}<i>${"★".repeat(5 - n)}</i></span>${cnt}편`;
+        btn.addEventListener("mouseenter", () => show(n));
+        btn.addEventListener("mouseleave", () => show(pinned));
+        btn.addEventListener("focus", () => show(n));
+        btn.addEventListener("blur", () => show(pinned));
+        btn.addEventListener("click", () => { pinned = pinned === n ? 0 : n; show(pinned); });
+        bar.append(btn);
+      }
+      sec.append(bar);
+    }
+    wrap.append(sec);
+  }
+  if (kind) showKind(kind);
+}
+
+function renderChips() {
+  const box = document.getElementById("chips");
+  box.innerHTML = "";
+  for (const t of DATA.types || []) {
+    const n = DATA.videos.filter((v) => v.type === t).length;
+    const c = document.createElement("button");
+    c.className = "chip"; c.dataset.t = t; c.textContent = t; c.setAttribute("aria-pressed", t === kind);
+    const num = document.createElement("span"); num.className = "num"; num.textContent = n; c.append(num);
+    if (!n) { c.classList.add("zero"); c.disabled = true; box.append(c); continue; }
+    c.addEventListener("mouseenter", () => showKind(t));
+    c.addEventListener("mouseleave", () => showKind(kind));
+    c.addEventListener("focus", () => showKind(t));
+    c.addEventListener("blur", () => showKind(kind));
+    c.addEventListener("click", () => { kind = kind === t ? null : t; showKind(kind); });
+    box.append(c);
+  }
+}
+
+async function load() {
+  DATA = window.VIDEOS || await fetch("videos.json", { cache: "no-store" }).then((r) => r.json());
+  if (DATA.title) { document.getElementById("title").textContent = DATA.title; document.title = DATA.title; }
+  renderChips(); render();
+  let t; addEventListener("resize", () => { clearTimeout(t); t = setTimeout(render, 150); });
+}
+load().catch(() => { document.getElementById("racks").innerHTML = `<p class="empty-msg">목록을 불러오지 못했어요.</p>`; });
+</script>
+</body>
+</html>
