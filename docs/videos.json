@@ -1,0 +1,111 @@
+{
+  "title": "나의 진열대",
+  "updated": "2026-12-04T22:41:36.913Z",
+  "types": [
+    "영화",
+    "드라마",
+    "예능",
+    "애니메이션"
+  ],
+  "videos": [
+    {
+      "id": "4181d642-b35c-80b2-82ae-e8ca50f911d0",
+      "url": "https://app.notion.com/p/X-4181d642b35c80b282aee8ca50f911d0",
+      "title": "친애하는 X",
+      "type": "드라마",
+      "watching": false,
+      "rating": "★★★★☆",
+      "cover": null,
+      "start": "2026-10-31",
+      "finished": "2026-11-02"
+    },
+    {
+      "id": "4181d642-b35c-80da-b3c6-ea7fe89faa4d",
+      "url": "https://app.notion.com/p/4181d642b35c80dab3c6ea7fe89faa4d",
+      "title": "백수 이세돌",
+      "type": "예능",
+      "watching": false,
+      "rating": "★★★☆☆",
+      "cover": null,
+      "start": "2026-10-30",
+      "finished": "2026-11-20"
+    },
+    {
+      "id": "4181d642-b35c-8021-a6c4-f0baac21f6e2",
+      "url": "https://app.notion.com/p/2-4181d642b35c8021a6c4f0baac21f6e2",
+      "title": "신인감독 김연경 2",
+      "type": "예능",
+      "watching": true,
+      "rating": "★★★★★",
+      "cover": null,
+      "start": "2026-10-11",
+      "finished": null
+    },
+    {
+      "id": "41a1d642-b35c-8075-82eb-eac9b5304a57",
+      "url": "https://app.notion.com/p/41a1d642b35c807582ebeac9b5304a57",
+      "title": "진격의 거인",
+      "type": "애니메이션",
+      "watching": false,
+      "rating": "★★★★★",
+      "cover": null,
+      "start": "2026-08-12",
+      "finished": "2026-08-12"
+    },
+    {
+      "id": "41a1d642-b35c-80cf-9091-c2091b24b321",
+      "url": "https://app.notion.com/p/41a1d642b35c80cf9091c2091b24b321",
+      "title": "리틀 포레스트",
+      "type": "영화",
+      "watching": false,
+      "rating": "★★★★☆",
+      "cover": null,
+      "start": "2026-10-18",
+      "finished": "2026-10-18"
+    },
+    {
+      "id": "41a1d642-b35c-8044-aa36-dfb3b87d024c",
+      "url": "https://app.notion.com/p/41a1d642b35c8044aa36dfb3b87d024c",
+      "title": "슈타인즈게이트",
+      "type": "애니메이션",
+      "watching": false,
+      "rating": "★★★★☆",
+      "cover": null,
+      "start": "2026-08-24",
+      "finished": "2026-08-24"
+    },
+    {
+      "id": "4231d642-b35c-8027-9885-cbcd34ab7529",
+      "url": "https://app.notion.com/p/100-4231d642b35c80279885cbcd34ab7529",
+      "title": "100일의 거짓말",
+      "type": "드라마",
+      "watching": false,
+      "rating": "★★★★★",
+      "cover": null,
+      "start": "2026-11-23",
+      "finished": "2026-11-29"
+    },
+    {
+      "id": "42a1d642-b35c-805b-929d-faa4cc91f827",
+      "url": "https://app.notion.com/p/42a1d642b35c805b929dfaa4cc91f827",
+      "title": "취사병 전설이 되다",
+      "type": "드라마",
+      "watching": false,
+      "rating": "★★★★☆",
+      "cover": null,
+      "start": "2026-10-20",
+      "finished": "2026-10-21"
+    },
+    {
+      "id": "42a1d642-b35c-80a8-b543-e93091311413",
+      "url": "https://app.notion.com/p/42a1d642b35c80a8b543e93091311413",
+      "title": "미스터 션샤인",
+      "type": "드라마",
+      "watching": true,
+      "rating": "",
+      "cover": null,
+      "start": "2026-11-29",
+      "finished": null
+    }
+  ]
+}
