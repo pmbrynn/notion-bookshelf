@@ -1,0 +1,51 @@
+name: 책장 업데이트
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"   # 15분마다
+  workflow_dispatch:          # Actions 탭에서 수동 실행
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bookshelf
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm install --no-audit --no-fund
+      - name: ① 표지 채우기
+        run: node scripts/fill_covers.mjs
+        env:
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+          NOTION_DATABASE_ID: ${{ secrets.NOTION_DATABASE_ID }}
+          YES24_API_KEY: ${{ secrets.YES24_API_KEY }}
+          ALADIN_TTB_KEY: ${{ secrets.ALADIN_TTB_KEY }}   # 선택: 장르 자동 입력용
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}       # 선택: 영화·드라마·예능 포스터
+          KMDB_API_KEY: ${{ secrets.KMDB_API_KEY }}       # 선택: 한국 영화 포스터 보충
+      - name: ② 책장 데이터 만들기
+        run: node scripts/build_shelf.mjs
+        env:
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+          NOTION_DATABASE_ID: ${{ secrets.NOTION_DATABASE_ID }}
+          YES24_API_KEY: ${{ secrets.YES24_API_KEY }}
+          ALADIN_TTB_KEY: ${{ secrets.ALADIN_TTB_KEY }}   # 선택: 장르 자동 입력용
+      - name: ③ 진열대 데이터 만들기
+        run: node scripts/build_videos.mjs
+        env:
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+          NOTION_DATABASE_ID: ${{ secrets.NOTION_DATABASE_ID }}
+      - name: 바뀐 내용 저장
+        run: |
+          git config user.name "bookshelf-bot"
+          git config user.email "bookshelf-bot@users.noreply.github.com"
+          git add docs/books.json docs/videos.json
+          git diff --cached --quiet || git commit -m "책장 업데이트"
+          git push
