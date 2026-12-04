@@ -1,6 +1,6 @@
 {
   "title": "나의 진열대",
-  "updated": "2026-12-04T22:41:36.913Z",
+  "updated": "2026-12-04T22:59:38.781Z",
   "types": [
     "영화",
     "드라마",
@@ -15,7 +15,7 @@
       "type": "드라마",
       "watching": false,
       "rating": "★★★★☆",
-      "cover": null,
+      "cover": "https://image.tmdb.org/t/p/w500/9eTQfA8lC4027DrG0PBvEBVRKuM.jpg",
       "start": "2026-10-31",
       "finished": "2026-11-02"
     },
@@ -26,7 +26,7 @@
       "type": "예능",
       "watching": false,
       "rating": "★★★☆☆",
-      "cover": null,
+      "cover": "https://image.tmdb.org/t/p/w500/qFHkGIZN09DenUAYVda7trxY2Mj.jpg",
       "start": "2026-10-30",
       "finished": "2026-11-20"
     },
@@ -37,7 +37,7 @@
       "type": "예능",
       "watching": true,
       "rating": "★★★★★",
-      "cover": null,
+      "cover": "https://image.tmdb.org/t/p/w500/osxdRGG2YqSivZjjZXwHfOjadfK.jpg",
       "start": "2026-10-11",
       "finished": null
     },
@@ -48,7 +48,7 @@
       "type": "애니메이션",
       "watching": false,
       "rating": "★★★★★",
-      "cover": null,
+      "cover": "https://image.tmdb.org/t/p/w500/kTYFXRdvo7GZWULKjeD4YZ929NC.jpg",
       "start": "2026-08-12",
       "finished": "2026-08-12"
     },
@@ -59,7 +59,7 @@
       "type": "영화",
       "watching": false,
       "rating": "★★★★☆",
-      "cover": null,
+      "cover": "https://image.tmdb.org/t/p/w500/adoiOpcuBUKeEqfzLqY47VBZN86.jpg",
       "start": "2026-10-18",
       "finished": "2026-10-18"
     },
@@ -81,7 +81,7 @@
       "type": "드라마",
       "watching": false,
       "rating": "★★★★★",
-      "cover": null,
+      "cover": "https://image.tmdb.org/t/p/w500/wf7l8ZfGGkOKcQGF3Htt5DDhBxD.jpg",
       "start": "2026-11-23",
       "finished": "2026-11-29"
     },
@@ -92,7 +92,7 @@
       "type": "드라마",
       "watching": false,
       "rating": "★★★★☆",
-      "cover": null,
+      "cover": "https://image.tmdb.org/t/p/w500/leTFMJR21vNnKe080wKLld6cMOP.jpg",
       "start": "2026-10-20",
       "finished": "2026-10-21"
     },
@@ -103,7 +103,7 @@
       "type": "드라마",
       "watching": true,
       "rating": "",
-      "cover": null,
+      "cover": "https://image.tmdb.org/t/p/w500/uSavP0BSfnyUaJe62f0ZTXIHLs8.jpg",
       "start": "2026-11-29",
       "finished": null
     }
