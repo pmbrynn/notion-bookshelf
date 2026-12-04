@@ -1,0 +1,14 @@
+{
+  "name": "notion-bookshelf",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "covers": "node scripts/fill_covers.mjs",
+    "shelf": "node scripts/build_shelf.mjs",
+    "all": "node scripts/fill_covers.mjs && node scripts/build_shelf.mjs"
+  },
+  "dependencies": {
+    "sharp": "^0.33.5"
+  }
+}
