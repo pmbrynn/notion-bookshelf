@@ -1,6 +1,6 @@
 {
   "title": "나의 책장",
-  "updated": "2026-12-04T07:48:35.748Z",
+  "updated": "2026-12-04T10:26:00.090Z",
   "books": [
     {
       "id": "4181d642-b35c-80c4-a383-d1dd290ab3ed",
@@ -396,7 +396,7 @@
       "finished": null,
       "rating": "★★★★★",
       "cover": "https://image.yes24.com/goods/140186522/L",
-      "pages": 272,
+      "pages": null,
       "start": "2026-12-01",
       "end": null,
       "color": "#dfce0c",
