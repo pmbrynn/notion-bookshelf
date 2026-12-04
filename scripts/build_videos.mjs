@@ -1,0 +1,42 @@
+// ③ 노션 DB의 영화·드라마·예능·애니메이션을 읽어 진열대 페이지용 docs/videos.json 을 만든다.
+import { writeFileSync } from "node:fs";
+import { config, env, getSchema, queryAll, read } from "./lib.mjs";
+
+const P = config.properties;
+const OUT = new URL("../docs/videos.json", import.meta.url);
+const dbId = env("NOTION_DATABASE_ID");
+const types = Object.keys(config.mediaTypes || {});
+
+const schema = await getSchema(dbId);
+const prop = schema.props[P.type];
+const op = { select: "equals", status: "equals", multi_select: "contains" }[prop?.type];
+const filter = op && types.length ? { or: types.map((t) => ({ property: P.type, [prop.type]: { [op]: t } })) } : null;
+const rows = filter ? await queryAll(dbId, filter) : [];
+rows.sort((a, b) => a.created_time.localeCompare(b.created_time));
+
+const videos = [];
+for (const page of rows) {
+  const status = read(page, P.status);
+  if (config.shelfStatuses?.length && status && !config.shelfStatuses.includes(status)) continue;
+  const genres = [read(page, P.type)].flat().filter(Boolean);
+  const watching = status === config.readingStatus;
+  const date = read(page, P.date);
+  videos.push({
+    id: page.id,
+    url: page.url,
+    title: read(page, schema.titleName) || "제목 없음",
+    type: types.find((t) => genres.includes(t)) || "",
+    watching,
+    rating: read(page, P.rating) || "",
+    cover: read(page, P.cover) || null,
+    start: (date?.start || "").slice(0, 10) || null,
+    // 감상 종료일 (범위가 아니면 시작일 = 본 날)
+    finished: watching ? null : (date?.end || date?.start || "").slice(0, 10) || null,
+  });
+}
+
+writeFileSync(
+  OUT,
+  JSON.stringify({ title: config.videoTitle || "나의 진열대", updated: new Date().toISOString(), types, videos }, null, 2)
+);
+console.log(`진열대에 ${videos.length}편`);
