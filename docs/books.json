@@ -1,6 +1,6 @@
 {
   "title": "나의 책장",
-  "updated": "2026-12-04T19:29:09.254Z",
+  "updated": "2026-12-04T22:06:26.887Z",
   "books": [
     {
       "id": "4181d642-b35c-80c4-a383-d1dd290ab3ed",
@@ -392,13 +392,13 @@
       "title": "뇌과학자는 이렇게 책을 읽습니다",
       "author": "모기 겐이치로",
       "type": "자기계발",
-      "reading": true,
-      "finished": null,
+      "reading": false,
+      "finished": "2026-12-04",
       "rating": "★★★★★",
       "cover": "https://image.yes24.com/goods/140186522/L",
       "pages": null,
       "start": "2026-12-01",
-      "end": null,
+      "end": "2026-12-04",
       "color": "#dfce0c",
       "tone": "#dfce0c",
       "colorVersion": 3,
