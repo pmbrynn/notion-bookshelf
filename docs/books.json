@@ -1,6 +1,6 @@
 {
   "title": "나의 책장",
-  "updated": "2026-12-04T05:07:08.730Z",
+  "updated": "2026-12-04T07:48:35.748Z",
   "books": [
     {
       "id": "4181d642-b35c-80c4-a383-d1dd290ab3ed",
@@ -250,7 +250,7 @@
       "type": "자기계발",
       "reading": true,
       "finished": null,
-      "rating": "★★★★☆",
+      "rating": "★★★★★",
       "cover": "https://image.yes24.com/goods/194171309/L",
       "pages": null,
       "start": "2026-11-18",
@@ -274,7 +274,7 @@
       "type": "소설",
       "reading": true,
       "finished": null,
-      "rating": "",
+      "rating": "★★☆☆☆",
       "cover": "https://image.yes24.com/goods/11865751/L",
       "pages": null,
       "start": "2026-11-22",
@@ -385,6 +385,30 @@
       "spineRatio": 0.0625,
       "spineHash": "180820afc59e4c004529377fb191dbc010dd7b49",
       "isbn": "9788954650212"
+    },
+    {
+      "id": "42a1d642-b35c-803b-9a50-fb60d4eedb3e",
+      "url": "https://app.notion.com/p/42a1d642b35c803b9a50fb60d4eedb3e",
+      "title": "뇌과학자는 이렇게 책을 읽습니다",
+      "author": "모기 겐이치로",
+      "type": "자기계발",
+      "reading": true,
+      "finished": null,
+      "rating": "★★★★★",
+      "cover": "https://image.yes24.com/goods/140186522/L",
+      "pages": 272,
+      "start": "2026-12-01",
+      "end": null,
+      "color": "#dfce0c",
+      "tone": "#dfce0c",
+      "colorVersion": 3,
+      "height": 190,
+      "depth": 17,
+      "link": "https://www.yes24.com/product/goods/140186522",
+      "spine": "https://image.yes24.com/goods/140186522/SIDE/L",
+      "spineRatio": 0.085,
+      "spineHash": "c520800c26f962dca1ad07c4cc40099d9844c183",
+      "isbn": "9791198895318"
     },
     {
       "id": "42a1d642-b35c-801f-9dfd-d13c71adab0a",
