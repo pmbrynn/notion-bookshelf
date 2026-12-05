@@ -1,6 +1,6 @@
 {
   "title": "나의 책장",
-  "updated": "2026-12-05T19:28:23.538Z",
+  "updated": "2026-12-05T20:02:55.092Z",
   "types": [
     "소설",
     "시",
@@ -736,7 +736,9 @@
       "type": "사회과학",
       "reading": false,
       "planned": true,
-      "platforms": [],
+      "platforms": [
+        "밀리 X"
+      ],
       "finished": null,
       "rating": "★★★☆☆",
       "cover": "https://image.yes24.com/goods/72251785/L",
@@ -796,7 +798,9 @@
       "type": "과학",
       "reading": false,
       "planned": true,
-      "platforms": [],
+      "platforms": [
+        "밀리 X"
+      ],
       "finished": null,
       "rating": "★★★★★",
       "cover": "https://image.yes24.com/goods/112924030/L",
@@ -887,7 +891,9 @@
       "type": "경제경영",
       "reading": false,
       "planned": true,
-      "platforms": [],
+      "platforms": [
+        "밀리 X"
+      ],
       "finished": null,
       "rating": "★★★★☆",
       "cover": "https://image.yes24.com/goods/110590517/L",
@@ -1036,7 +1042,7 @@
       "id": "42d1d642-b35c-8086-8042-c01ea4703ebf",
       "url": "https://app.notion.com/p/42d1d642b35c80868042c01ea4703ebf",
       "title": "뉘벨룽겐의 노래",
-      "author": "프란츠 퓌만",
+      "author": "작자 미상",
       "type": "시",
       "reading": false,
       "planned": true,
@@ -1069,7 +1075,9 @@
       "type": "소설",
       "reading": false,
       "planned": true,
-      "platforms": [],
+      "platforms": [
+        "밀리 X"
+      ],
       "finished": null,
       "rating": "",
       "cover": "https://image.yes24.com/goods/103168353/L",
@@ -1098,7 +1106,9 @@
       "type": "소설",
       "reading": false,
       "planned": true,
-      "platforms": [],
+      "platforms": [
+        "밀리"
+      ],
       "finished": null,
       "rating": "",
       "cover": "https://image.yes24.com/goods/399005/L",

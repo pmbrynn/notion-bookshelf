@@ -1,6 +1,6 @@
 {
   "title": "나의 진열대",
-  "updated": "2026-12-05T19:28:24.098Z",
+  "updated": "2026-12-05T20:02:55.782Z",
   "types": [
     "영화",
     "드라마",
@@ -17,7 +17,9 @@
       "creator": "Ban Ji-woon",
       "watching": false,
       "planned": false,
-      "platforms": [],
+      "platforms": [
+        "티빙"
+      ],
       "rating": "★★★★☆",
       "cover": "https://image.tmdb.org/t/p/w500/9eTQfA8lC4027DrG0PBvEBVRKuM.jpg",
       "start": "2026-10-31",
@@ -33,7 +35,9 @@
       "creator": "",
       "watching": false,
       "planned": false,
-      "platforms": [],
+      "platforms": [
+        "웨이브"
+      ],
       "rating": "★★★☆☆",
       "cover": "https://image.tmdb.org/t/p/w500/qFHkGIZN09DenUAYVda7trxY2Mj.jpg",
       "start": "2026-10-30",
@@ -49,7 +53,9 @@
       "creator": "정윤정",
       "watching": true,
       "planned": false,
-      "platforms": [],
+      "platforms": [
+        "웨이브"
+      ],
       "rating": "★★★★★",
       "cover": "https://image.tmdb.org/t/p/w500/osxdRGG2YqSivZjjZXwHfOjadfK.jpg",
       "start": "2026-10-11",
@@ -65,7 +71,9 @@
       "creator": "아라키 테츠로, 肥塚正史",
       "watching": false,
       "planned": false,
-      "platforms": [],
+      "platforms": [
+        "라프텔"
+      ],
       "rating": "★★★★★",
       "cover": "https://image.tmdb.org/t/p/w500/kTYFXRdvo7GZWULKjeD4YZ929NC.jpg",
       "start": "2026-08-12",
@@ -81,7 +89,9 @@
       "creator": "임순례",
       "watching": false,
       "planned": false,
-      "platforms": [],
+      "platforms": [
+        "쿠팡플레이"
+      ],
       "rating": "★★★★☆",
       "cover": "https://image.tmdb.org/t/p/w500/adoiOpcuBUKeEqfzLqY47VBZN86.jpg",
       "start": "2026-10-18",
@@ -97,7 +107,9 @@
       "creator": "おざわかずひろ, 若林漢二",
       "watching": false,
       "planned": false,
-      "platforms": [],
+      "platforms": [
+        "라프텔"
+      ],
       "rating": "★★★★☆",
       "cover": "https://image.tmdb.org/t/p/w500/6iysgZr6Upm5RlAlVFo5f4D9euu.jpg",
       "start": "2026-08-24",
@@ -113,7 +125,9 @@
       "creator": "류보리, 유인식",
       "watching": false,
       "planned": false,
-      "platforms": [],
+      "platforms": [
+        "넷플릭스"
+      ],
       "rating": "★★★★★",
       "cover": "https://image.tmdb.org/t/p/w500/wf7l8ZfGGkOKcQGF3Htt5DDhBxD.jpg",
       "start": "2026-11-23",
@@ -129,7 +143,9 @@
       "creator": "최룡",
       "watching": false,
       "planned": false,
-      "platforms": [],
+      "platforms": [
+        "티빙"
+      ],
       "rating": "★★★★☆",
       "cover": "https://image.tmdb.org/t/p/w500/leTFMJR21vNnKe080wKLld6cMOP.jpg",
       "start": "2026-10-20",
@@ -145,7 +161,9 @@
       "creator": "이응복, 김은숙",
       "watching": true,
       "planned": false,
-      "platforms": [],
+      "platforms": [
+        "넷플릭스"
+      ],
       "rating": "",
       "cover": "https://image.tmdb.org/t/p/w500/uSavP0BSfnyUaJe62f0ZTXIHLs8.jpg",
       "start": "2026-11-29",
