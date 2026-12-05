@@ -27,7 +27,6 @@ jobs:
           NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
           NOTION_DATABASE_ID: ${{ secrets.NOTION_DATABASE_ID }}
           YES24_API_KEY: ${{ secrets.YES24_API_KEY }}
-          ALADIN_TTB_KEY: ${{ secrets.ALADIN_TTB_KEY }}   # 선택: 장르 자동 입력용
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}       # 선택: 영화·드라마·예능 포스터
           KMDB_API_KEY: ${{ secrets.KMDB_API_KEY }}       # 선택: 한국 영화 포스터 보충
           KOPIS_API_KEY: ${{ secrets.KOPIS_API_KEY }}     # 선택: 공연 포스터 (KOPIS)
@@ -37,7 +36,6 @@ jobs:
           NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
           NOTION_DATABASE_ID: ${{ secrets.NOTION_DATABASE_ID }}
           YES24_API_KEY: ${{ secrets.YES24_API_KEY }}
-          ALADIN_TTB_KEY: ${{ secrets.ALADIN_TTB_KEY }}   # 선택: 장르 자동 입력용
       - name: ③ 진열대 데이터 만들기
         run: node scripts/build_videos.mjs
         env:
