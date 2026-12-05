@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>감상 달력</title>
+</head>
+<body>
+<script>
+// GitHub Pages는 페이지를 10분간 캐시함 → 이 파일은 고정해 두고, 실제 페이지(cal.html)는 매번 최신으로 불러옴
+(async () => {
+  const t = Date.now();
+  try {
+    let html = await (await fetch("cal.html?t=" + t, { cache: "no-store" })).text();
+    html = html.replace(/(src|href)="([\w.-]+\.(?:js|css))"/g, (m, a, f) => a + '="' + f + "?t=" + t + '"');
+    document.open(); document.write(html); document.close();
+  } catch (e) {
+    location.replace("cal.html");
+  }
+})();
+</script>
+</body>
+</html>
