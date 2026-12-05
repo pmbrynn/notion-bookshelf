@@ -1,6 +1,6 @@
 {
   "title": "나의 책장",
-  "updated": "2026-12-05T19:08:43.026Z",
+  "updated": "2026-12-05T19:12:02.440Z",
   "types": [
     "소설",
     "시",
@@ -42,6 +42,7 @@
       "spineRatio": 0.09,
       "spineHash": "d03c10e01564b530deaea8d1452d5a5e0b76544d",
       "aladinTried": false,
+      "aladinV": null,
       "isbn": "9791124575178"
     },
     {
@@ -71,6 +72,7 @@
       "spineRatio": 0.0675,
       "spineHash": "c74e9153929a411b8edc7a00e59c51e3b8d26904",
       "aladinTried": false,
+      "aladinV": null,
       "isbn": "9791130657462"
     },
     {
@@ -100,6 +102,7 @@
       "spineRatio": 0.1525,
       "spineHash": "96e6a1f5f8aa2fead54e253724e7e5488c0352da",
       "aladinTried": false,
+      "aladinV": null,
       "isbn": "9791194654469"
     },
     {
@@ -129,6 +132,7 @@
       "spineRatio": 0.0925,
       "spineHash": "496818e20d442fcc9ebc9c692c7c3c9e8697a692",
       "aladinTried": false,
+      "aladinV": null,
       "isbn": "9791165343729"
     },
     {
@@ -158,6 +162,7 @@
       "spineRatio": 0.09,
       "spineHash": "a18011ffa8a857073f80fb0f126bbffbc110024b",
       "aladinTried": false,
+      "aladinV": null,
       "isbn": "9791165341909"
     },
     {
@@ -187,6 +192,7 @@
       "spineRatio": 0.105,
       "spineHash": "afb413e4b3360f8acaf4e4b704bd41fa9a8964d2",
       "aladinTried": false,
+      "aladinV": null,
       "isbn": "9791194891178"
     },
     {
@@ -216,6 +222,7 @@
       "spineRatio": 0.0625,
       "spineHash": "5ac1500fa9d382d874be525fa2d97f810627dc2d",
       "aladinTried": false,
+      "aladinV": null,
       "isbn": "9791168223318"
     },
     {
@@ -245,6 +252,7 @@
       "spineRatio": 0.105,
       "spineHash": "c92a16a51a31228c32ca0cd3977341a2c72a7710",
       "aladinTried": false,
+      "aladinV": null,
       "isbn": "9791172134297"
     },
     {
@@ -274,6 +282,7 @@
       "spineRatio": 0.09,
       "spineHash": "68e7240e37d3cf3598c3c2bad602d936229e6747",
       "aladinTried": false,
+      "aladinV": null,
       "isbn": "9791194508700"
     },
     {
@@ -303,6 +312,7 @@
       "spineRatio": 0.0775,
       "spineHash": "d57e43b538951b02db2c66d140c6987ee55f2cc9",
       "aladinTried": false,
+      "aladinV": null,
       "isbn": "9788936439002"
     },
     {
@@ -332,6 +342,7 @@
       "spineRatio": 0.12,
       "spineHash": "88e673b6aad419e45de9554a51190911db4dfe6d",
       "aladinTried": false,
+      "aladinV": null,
       "isbn": "9791124656037"
     },
     {
@@ -361,6 +372,7 @@
       "spineRatio": 0.075,
       "spineHash": "5d16cd6a62fff9d2ab60678c990d9cc14e9bb16c",
       "aladinTried": false,
+      "aladinV": null,
       "isbn": "9788938201010"
     },
     {
@@ -390,6 +402,7 @@
       "spineRatio": 0.085,
       "spineHash": "d983ce78b8dea30785345d13f94aaedb963ccb67",
       "aladinTried": false,
+      "aladinV": null,
       "isbn": "9791194930372"
     },
     {
@@ -419,6 +432,7 @@
       "spineRatio": 0.09,
       "spineHash": "4d9a2300355349729b5f4d6f1053f73a81ab05cc",
       "aladinTried": false,
+      "aladinV": null,
       "isbn": "9791169086523"
     },
     {
@@ -448,6 +462,7 @@
       "spineRatio": 0.1,
       "spineHash": "d1007e88468faaf016326647e460faf7a5958d50",
       "aladinTried": false,
+      "aladinV": null,
       "isbn": "9791193939390"
     },
     {
@@ -477,6 +492,7 @@
       "spineRatio": 0.09,
       "spineHash": "5b115acd895bc7ae3124a9c0996244ba7e2419a7",
       "aladinTried": false,
+      "aladinV": null,
       "isbn": "9791141602376"
     },
     {
@@ -506,6 +522,7 @@
       "spineRatio": 0.0625,
       "spineHash": "180820afc59e4c004529377fb191dbc010dd7b49",
       "aladinTried": false,
+      "aladinV": null,
       "isbn": "9788954650212"
     },
     {
@@ -535,6 +552,7 @@
       "spineRatio": 0.085,
       "spineHash": "c520800c26f962dca1ad07c4cc40099d9844c183",
       "aladinTried": false,
+      "aladinV": null,
       "isbn": "9791198895318"
     },
     {
@@ -564,6 +582,7 @@
       "spineRatio": 0.1225,
       "spineHash": "192d68f202b9efc4d1c815f0ace7b92cc43d5265",
       "aladinTried": false,
+      "aladinV": null,
       "isbn": "9791130605210"
     },
     {
@@ -593,6 +612,7 @@
       "spineRatio": 0.075,
       "spineHash": "f04a6dd51f1d0b2b8ee33240094bc311add7896f",
       "aladinTried": false,
+      "aladinV": null,
       "isbn": "9791199405813"
     },
     {
@@ -622,6 +642,7 @@
       "spineRatio": 0.1125,
       "spineHash": "8735000e319f34e8d2325c3bc57e4a95d8f76381",
       "aladinTried": false,
+      "aladinV": null,
       "isbn": "9788957331071"
     },
     {
@@ -651,6 +672,7 @@
       "spineRatio": 0.1125,
       "spineHash": "dfa95bcf4ae3809963fa809adf8f9e85785c966a",
       "aladinTried": false,
+      "aladinV": null,
       "isbn": "9788932317045"
     },
     {
@@ -680,6 +702,7 @@
       "spineRatio": 0.1725,
       "spineHash": "98788f70d24c6e7baa1052ef1700ed56f6b65ea7",
       "aladinTried": false,
+      "aladinV": null,
       "isbn": "9791159350320"
     },
     {
@@ -707,6 +730,7 @@
       "spineRatio": 0.075,
       "spineHash": "0677f1b670d8d672dc77212b44c32de092c69f7c",
       "aladinTried": false,
+      "aladinV": null,
       "isbn": "9788934995340"
     },
     {
@@ -736,6 +760,7 @@
       "spineRatio": null,
       "spineHash": null,
       "aladinTried": false,
+      "aladinV": null,
       "isbn": null
     },
     {
@@ -763,6 +788,7 @@
       "spineRatio": 0.115,
       "spineHash": "f28303c8653a039805f988d7e6d782845dd7749d",
       "aladinTried": false,
+      "aladinV": null,
       "isbn": "9791158904692"
     },
     {
@@ -792,6 +818,7 @@
       "spineRatio": 0.2125,
       "spineHash": "9b56b2f31df553b4d9f2a75bbba6b814c1c580e0",
       "aladinTried": false,
+      "aladinV": null,
       "isbn": "9788932916811"
     },
     {
@@ -821,6 +848,7 @@
       "spineRatio": null,
       "spineHash": null,
       "aladinTried": true,
+      "aladinV": 2,
       "isbn": "9788952768872"
     },
     {
@@ -848,6 +876,7 @@
       "spineRatio": 0.1025,
       "spineHash": "89f8ab59273a9bc880119a6e4683409769ffc383",
       "aladinTried": false,
+      "aladinV": null,
       "isbn": "9788984292482"
     },
     {
@@ -873,10 +902,11 @@
       "height": 195,
       "depth": 35,
       "link": "https://www.yes24.com/product/goods/4551833",
-      "spine": null,
-      "spineRatio": 0.0525,
-      "spineHash": "fb5aeaba93e231e0a9a46f00546437e94587b46f",
+      "spine": "https://image.aladin.co.kr/product/857/87/spineflip/8932911509_d.jpg",
+      "spineRatio": 0.184,
+      "spineHash": "ec011af7abb4931d5cba1e5598d4f420babc96be",
       "aladinTried": true,
+      "aladinV": 2,
       "isbn": "9788932911502"
     },
     {
@@ -904,6 +934,7 @@
       "spineRatio": 0.06,
       "spineHash": "2abaf1ec3f09eb0d79a364887156338511455e72",
       "aladinTried": false,
+      "aladinV": null,
       "isbn": "9788937460753"
     },
     {
@@ -931,6 +962,7 @@
       "spineRatio": 0.085,
       "spineHash": "953d9c43c6ff92dc656d16f7b25103e976d071de",
       "aladinTried": true,
+      "aladinV": 2,
       "isbn": "9788949703015"
     },
     {
@@ -960,6 +992,7 @@
       "spineRatio": 0.035,
       "spineHash": "bb04bef216ec71883724ac37c88710320e8d8f11",
       "aladinTried": true,
+      "aladinV": 2,
       "isbn": "9788956609324"
     },
     {
@@ -983,10 +1016,11 @@
       "height": 210,
       "depth": 20,
       "link": "https://www.yes24.com/product/goods/7883508",
-      "spine": null,
-      "spineRatio": null,
-      "spineHash": null,
+      "spine": "https://image.aladin.co.kr/product/2043/35/spineflip/896680571X_D.jpg",
+      "spineRatio": 0.0668,
+      "spineHash": "655492abc9b96c5288eafba66f5547daf77af604",
       "aladinTried": true,
+      "aladinV": 2,
       "isbn": "9788966805716"
     },
     {
@@ -1014,6 +1048,7 @@
       "spineRatio": 0.06,
       "spineHash": "2b7575d95a959581abc383d41a7d38478e2c096f",
       "aladinTried": false,
+      "aladinV": null,
       "isbn": "9788937463884"
     },
     {
@@ -1041,6 +1076,7 @@
       "spineRatio": 0.075,
       "spineHash": "643c5edaa1fa5adcfd0768854823bafc930dfdb2",
       "aladinTried": false,
+      "aladinV": null,
       "isbn": "9788937460876"
     },
     {
@@ -1070,6 +1106,7 @@
       "spineRatio": 0.095,
       "spineHash": "f4a7f78b90fd1f38a2ab726e951a74a4e3c58e3a",
       "aladinTried": false,
+      "aladinV": null,
       "isbn": "9791157076529"
     },
     {
@@ -1099,6 +1136,7 @@
       "spineRatio": 0.1025,
       "spineHash": "871a3dc3ea9fcbb06f531609b6be84133bbf731f",
       "aladinTried": false,
+      "aladinV": null,
       "isbn": "9791189433611"
     },
     {
@@ -1128,6 +1166,7 @@
       "spineRatio": 0.1025,
       "spineHash": "e1a05bdbaea000f0e36f9ed5d3fa864fbca14eea",
       "aladinTried": false,
+      "aladinV": null,
       "isbn": "9788931025040"
     },
     {
@@ -1157,6 +1196,7 @@
       "spineRatio": null,
       "spineHash": null,
       "aladinTried": false,
+      "aladinV": null,
       "isbn": null
     },
     {
@@ -1186,6 +1226,7 @@
       "spineRatio": null,
       "spineHash": null,
       "aladinTried": true,
+      "aladinV": 2,
       "isbn": "9788984056725"
     },
     {
@@ -1215,6 +1256,7 @@
       "spineRatio": 0.075,
       "spineHash": "74383af75b5710e9dff6cace2e143672d42ba59f",
       "aladinTried": false,
+      "aladinV": null,
       "isbn": "9791197329579"
     },
     {
@@ -1244,6 +1286,7 @@
       "spineRatio": 0.12,
       "spineHash": "de636071ef581c80c8caa973944775f07fa406e9",
       "aladinTried": false,
+      "aladinV": null,
       "isbn": "9788934933878"
     },
     {
@@ -1271,6 +1314,7 @@
       "spineRatio": null,
       "spineHash": null,
       "aladinTried": true,
+      "aladinV": 2,
       "isbn": "9788949702995"
     },
     {
@@ -1298,6 +1342,7 @@
       "spineRatio": null,
       "spineHash": null,
       "aladinTried": true,
+      "aladinV": 2,
       "isbn": "9788949703008"
     },
     {
@@ -1327,6 +1372,7 @@
       "spineRatio": 0.2175,
       "spineHash": "76a2959a7a8c118303a24fef0da2c0cdcfbd525b",
       "aladinTried": false,
+      "aladinV": null,
       "isbn": "9788932916804"
     },
     {
@@ -1352,10 +1398,11 @@
       "height": 195,
       "depth": 35,
       "link": "https://www.yes24.com/product/goods/4522407",
-      "spine": null,
-      "spineRatio": null,
-      "spineHash": null,
+      "spine": "https://image.aladin.co.kr/product/857/20/spineflip/8932911487_d.jpg",
+      "spineRatio": 0.1984,
+      "spineHash": "894f8fee7ee9030b8fc221b14429aa90c4f93c4d",
       "aladinTried": true,
+      "aladinV": 2,
       "isbn": "9788932911489"
     },
     {
@@ -1385,6 +1432,7 @@
       "spineRatio": 0.2,
       "spineHash": "c5a3aecbf508ddb3943cdbbc2e66f0e56b76af8f",
       "aladinTried": false,
+      "aladinV": null,
       "isbn": "9788932911496"
     },
     {
@@ -1414,6 +1462,7 @@
       "spineRatio": null,
       "spineHash": null,
       "aladinTried": true,
+      "aladinV": 2,
       "isbn": "9788956609324"
     }
   ]
