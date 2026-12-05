@@ -2,7 +2,7 @@ name: 책장 업데이트
 
 on:
   schedule:
-    - cron: "*/15 * * * *"   # 15분마다
+    - cron: "7 */3 * * *"   # 3시간마다 (수정 후 바로 보려면 노션 '책장 업데이트' 버튼)
   workflow_dispatch:          # Actions 탭에서 수동 실행
 
 permissions:
