@@ -1,6 +1,6 @@
 {
   "title": "나의 책장",
-  "updated": "2026-12-05T19:06:11.289Z",
+  "updated": "2026-12-05T19:08:43.026Z",
   "types": [
     "소설",
     "시",
@@ -820,7 +820,7 @@
       "spine": null,
       "spineRatio": null,
       "spineHash": null,
-      "aladinTried": false,
+      "aladinTried": true,
       "isbn": "9788952768872"
     },
     {
@@ -876,7 +876,7 @@
       "spine": null,
       "spineRatio": 0.0525,
       "spineHash": "fb5aeaba93e231e0a9a46f00546437e94587b46f",
-      "aladinTried": false,
+      "aladinTried": true,
       "isbn": "9788932911502"
     },
     {
@@ -930,7 +930,7 @@
       "spine": null,
       "spineRatio": 0.085,
       "spineHash": "953d9c43c6ff92dc656d16f7b25103e976d071de",
-      "aladinTried": false,
+      "aladinTried": true,
       "isbn": "9788949703015"
     },
     {
@@ -959,7 +959,7 @@
       "spine": null,
       "spineRatio": 0.035,
       "spineHash": "bb04bef216ec71883724ac37c88710320e8d8f11",
-      "aladinTried": false,
+      "aladinTried": true,
       "isbn": "9788956609324"
     },
     {
@@ -986,7 +986,7 @@
       "spine": null,
       "spineRatio": null,
       "spineHash": null,
-      "aladinTried": false,
+      "aladinTried": true,
       "isbn": "9788966805716"
     },
     {
@@ -1185,7 +1185,7 @@
       "spine": null,
       "spineRatio": null,
       "spineHash": null,
-      "aladinTried": false,
+      "aladinTried": true,
       "isbn": "9788984056725"
     },
     {
@@ -1270,7 +1270,7 @@
       "spine": null,
       "spineRatio": null,
       "spineHash": null,
-      "aladinTried": false,
+      "aladinTried": true,
       "isbn": "9788949702995"
     },
     {
@@ -1297,7 +1297,7 @@
       "spine": null,
       "spineRatio": null,
       "spineHash": null,
-      "aladinTried": false,
+      "aladinTried": true,
       "isbn": "9788949703008"
     },
     {
@@ -1355,7 +1355,7 @@
       "spine": null,
       "spineRatio": null,
       "spineHash": null,
-      "aladinTried": false,
+      "aladinTried": true,
       "isbn": "9788932911489"
     },
     {
@@ -1413,7 +1413,7 @@
       "spine": null,
       "spineRatio": null,
       "spineHash": null,
-      "aladinTried": false,
+      "aladinTried": true,
       "isbn": "9788956609324"
     }
   ]
