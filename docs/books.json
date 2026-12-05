@@ -1,6 +1,6 @@
 {
   "title": "나의 책장",
-  "updated": "2026-12-05T20:02:55.092Z",
+  "updated": "2026-12-05T20:05:09.394Z",
   "types": [
     "소설",
     "시",
@@ -1046,7 +1046,9 @@
       "type": "시",
       "reading": false,
       "planned": true,
-      "platforms": [],
+      "platforms": [
+        "밀리 X"
+      ],
       "finished": null,
       "rating": "",
       "cover": "https://image.yes24.com/goods/7883508/L",
@@ -1407,6 +1409,35 @@
       "aladinTried": true,
       "aladinV": 2,
       "isbn": "9788949703008"
+    },
+    {
+      "id": "42d1d642-b35c-80f2-9bb3-ee077dbfc8f0",
+      "url": "https://app.notion.com/p/42d1d642b35c80f29bb3ee077dbfc8f0",
+      "title": "쓸 만한 어른",
+      "author": "이호선",
+      "type": "자기계발",
+      "reading": false,
+      "planned": true,
+      "platforms": [],
+      "finished": null,
+      "rating": "",
+      "cover": "https://image.yes24.com/goods/199725838/L",
+      "pages": 308,
+      "start": null,
+      "end": null,
+      "color": "#f9f5d3",
+      "tone": "#f9f5d3",
+      "colorVersion": 3,
+      "height": 205,
+      "depth": 20,
+      "link": "https://www.yes24.com/product/goods/199725838",
+      "spine": "https://image.yes24.com/goods/199725838/SIDE/L",
+      "spineRatio": 0.09,
+      "spineHash": "7c4595b5ac67122fb8e803080f5c1a7204789077",
+      "pagesChecked": true,
+      "aladinTried": false,
+      "aladinV": null,
+      "isbn": "9791168275164"
     },
     {
       "id": "42d1d642-b35c-8091-a9e7-dda3bb81d8a7",
