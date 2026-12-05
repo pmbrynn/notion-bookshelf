@@ -1,0 +1,43 @@
+{
+  "properties": {
+    "type": "장르",
+    "cover": "표지",
+    "isbn": "ISBN",
+    "author": "창작자",
+    "pages": "쪽수",
+    "status": "진행상태",
+    "rating": "평점",
+    "date": "감상일",
+    "query": "검색어",
+    "platform": "플랫폼"
+  },
+  "bookTypes": [
+    "소설",
+    "시",
+    "에세이",
+    "인문",
+    "역사",
+    "사회과학",
+    "과학",
+    "예술",
+    "자기계발",
+    "경제경영",
+    "실용"
+  ],
+  "mediaTypes": {
+    "영화": "movie",
+    "드라마": "tv",
+    "예능": "tv",
+    "애니메이션": "any",
+    "공연": "stage"
+  },
+  "shelfStatuses": [
+    "완료",
+    "감상 중"
+  ],
+  "readingStatus": "감상 중",
+  "setPageCover": true,
+  "shelfTitle": "나의 책장",
+  "realSpines": true,
+  "plannedStatus": "예정"
+}
