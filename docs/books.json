@@ -1,6 +1,6 @@
 {
   "title": "나의 책장",
-  "updated": "2026-12-05T19:00:08.999Z",
+  "updated": "2026-12-05T19:03:28.612Z",
   "types": [
     "소설",
     "시",
@@ -773,7 +773,9 @@
       "type": "소설",
       "reading": false,
       "planned": true,
-      "platforms": [],
+      "platforms": [
+        "밀리"
+      ],
       "finished": null,
       "rating": "",
       "cover": "https://image.yes24.com/goods/15205529/L",
@@ -800,7 +802,9 @@
       "type": "사회과학",
       "reading": false,
       "planned": true,
-      "platforms": [],
+      "platforms": [
+        "밀리 X"
+      ],
       "finished": null,
       "rating": "★★★★★",
       "cover": "https://image.yes24.com/goods/8743908/L",
@@ -854,7 +858,9 @@
       "type": "소설",
       "reading": false,
       "planned": true,
-      "platforms": [],
+      "platforms": [
+        "밀리"
+      ],
       "finished": null,
       "rating": "",
       "cover": "https://image.yes24.com/goods/4551833/L",
@@ -935,7 +941,9 @@
       "type": "소설",
       "reading": false,
       "planned": true,
-      "platforms": [],
+      "platforms": [
+        "밀리 X"
+      ],
       "finished": null,
       "rating": "",
       "cover": "https://image.yes24.com/goods/23902406/L",
@@ -1043,7 +1051,9 @@
       "type": "소설",
       "reading": false,
       "planned": true,
-      "platforms": [],
+      "platforms": [
+        "밀리"
+      ],
       "finished": null,
       "rating": "",
       "cover": "https://image.yes24.com/goods/148120365/L",
@@ -1153,7 +1163,9 @@
       "type": "실용",
       "reading": false,
       "planned": true,
-      "platforms": [],
+      "platforms": [
+        "밀리 X"
+      ],
       "finished": null,
       "rating": "",
       "cover": "https://image.yes24.com/goods/6708052/L",
@@ -1292,7 +1304,9 @@
       "type": "소설",
       "reading": false,
       "planned": true,
-      "platforms": [],
+      "platforms": [
+        "밀리"
+      ],
       "finished": null,
       "rating": "",
       "cover": "https://image.yes24.com/goods/15205532/L",
@@ -1319,7 +1333,9 @@
       "type": "소설",
       "reading": false,
       "planned": true,
-      "platforms": [],
+      "platforms": [
+        "밀리"
+      ],
       "finished": null,
       "rating": "",
       "cover": "https://image.yes24.com/goods/4522407/L",
@@ -1346,7 +1362,9 @@
       "type": "소설",
       "reading": false,
       "planned": true,
-      "platforms": [],
+      "platforms": [
+        "밀리"
+      ],
       "finished": null,
       "rating": "",
       "cover": "https://image.yes24.com/goods/4551790/L",
@@ -1373,11 +1391,13 @@
       "type": "소설",
       "reading": false,
       "planned": true,
-      "platforms": [],
+      "platforms": [
+        "밀리 X"
+      ],
       "finished": null,
       "rating": "",
       "cover": "https://image.yes24.com/goods/23902406/L",
-      "pages": 428,
+      "pages": null,
       "start": null,
       "end": null,
       "color": "#cbc7e2",
