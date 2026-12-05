@@ -1,6 +1,6 @@
 {
   "title": "나의 진열대",
-  "updated": "2026-12-04T23:49:51.882Z",
+  "updated": "2026-12-05T00:04:26.118Z",
   "types": [
     "영화",
     "드라마",
@@ -17,7 +17,9 @@
       "rating": "★★★★☆",
       "cover": "https://image.tmdb.org/t/p/w500/9eTQfA8lC4027DrG0PBvEBVRKuM.jpg",
       "start": "2026-10-31",
-      "finished": "2026-11-02"
+      "finished": "2026-11-02",
+      "tone": "#593936",
+      "colorVersion": 3
     },
     {
       "id": "4181d642-b35c-80da-b3c6-ea7fe89faa4d",
@@ -28,7 +30,9 @@
       "rating": "★★★☆☆",
       "cover": "https://image.tmdb.org/t/p/w500/qFHkGIZN09DenUAYVda7trxY2Mj.jpg",
       "start": "2026-10-30",
-      "finished": "2026-11-20"
+      "finished": "2026-11-20",
+      "tone": "#8c775d",
+      "colorVersion": 3
     },
     {
       "id": "4181d642-b35c-8021-a6c4-f0baac21f6e2",
@@ -39,7 +43,9 @@
       "rating": "★★★★★",
       "cover": "https://image.tmdb.org/t/p/w500/osxdRGG2YqSivZjjZXwHfOjadfK.jpg",
       "start": "2026-10-11",
-      "finished": null
+      "finished": null,
+      "tone": "#833b32",
+      "colorVersion": 3
     },
     {
       "id": "41a1d642-b35c-8075-82eb-eac9b5304a57",
@@ -50,7 +56,9 @@
       "rating": "★★★★★",
       "cover": "https://image.tmdb.org/t/p/w500/kTYFXRdvo7GZWULKjeD4YZ929NC.jpg",
       "start": "2026-08-12",
-      "finished": "2026-08-12"
+      "finished": "2026-08-12",
+      "tone": "#a0693f",
+      "colorVersion": 3
     },
     {
       "id": "41a1d642-b35c-80cf-9091-c2091b24b321",
@@ -61,7 +69,9 @@
       "rating": "★★★★☆",
       "cover": "https://image.tmdb.org/t/p/w500/adoiOpcuBUKeEqfzLqY47VBZN86.jpg",
       "start": "2026-10-18",
-      "finished": "2026-10-18"
+      "finished": "2026-10-18",
+      "tone": "#ab8d74",
+      "colorVersion": 3
     },
     {
       "id": "41a1d642-b35c-8044-aa36-dfb3b87d024c",
@@ -70,9 +80,11 @@
       "type": "애니메이션",
       "watching": false,
       "rating": "★★★★☆",
-      "cover": null,
+      "cover": "https://image.tmdb.org/t/p/w500/6iysgZr6Upm5RlAlVFo5f4D9euu.jpg",
       "start": "2026-08-24",
-      "finished": "2026-08-24"
+      "finished": "2026-08-24",
+      "tone": "#8589b4",
+      "colorVersion": 3
     },
     {
       "id": "4231d642-b35c-8027-9885-cbcd34ab7529",
@@ -83,7 +95,9 @@
       "rating": "★★★★★",
       "cover": "https://image.tmdb.org/t/p/w500/wf7l8ZfGGkOKcQGF3Htt5DDhBxD.jpg",
       "start": "2026-11-23",
-      "finished": "2026-11-29"
+      "finished": "2026-11-29",
+      "tone": "#5a3329",
+      "colorVersion": 3
     },
     {
       "id": "42a1d642-b35c-805b-929d-faa4cc91f827",
@@ -94,7 +108,9 @@
       "rating": "★★★★☆",
       "cover": "https://image.tmdb.org/t/p/w500/leTFMJR21vNnKe080wKLld6cMOP.jpg",
       "start": "2026-10-20",
-      "finished": "2026-10-21"
+      "finished": "2026-10-21",
+      "tone": "#c1ac9b",
+      "colorVersion": 3
     },
     {
       "id": "42a1d642-b35c-80a8-b543-e93091311413",
@@ -105,7 +121,9 @@
       "rating": "",
       "cover": "https://image.tmdb.org/t/p/w500/uSavP0BSfnyUaJe62f0ZTXIHLs8.jpg",
       "start": "2026-11-29",
-      "finished": null
+      "finished": null,
+      "tone": "#cab19e",
+      "colorVersion": 3
     }
   ]
 }
