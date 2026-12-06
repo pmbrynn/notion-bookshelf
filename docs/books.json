@@ -1,6 +1,6 @@
 {
   "title": "나의 책장",
-  "updated": "2026-12-05T21:50:18.030Z",
+  "updated": "2026-12-06T00:56:40.716Z",
   "types": [
     "소설",
     "시",
@@ -1562,6 +1562,37 @@
       "aladinTried": true,
       "aladinV": 2,
       "isbn": "9788956609324"
+    },
+    {
+      "id": "42e1d642-b35c-80f3-8b1e-d8360323f10a",
+      "url": "https://app.notion.com/p/42e1d642b35c80f38b1ed8360323f10a",
+      "title": "일의 기쁨과 슬픔",
+      "author": "장류진",
+      "type": "소설",
+      "reading": false,
+      "planned": true,
+      "platforms": [
+        "밀리"
+      ],
+      "finished": null,
+      "rating": "",
+      "cover": "https://image.yes24.com/goods/80742923/L",
+      "pages": 236,
+      "start": null,
+      "end": null,
+      "color": "#ecc2e6",
+      "tone": "#ecc2e6",
+      "colorVersion": 3,
+      "height": 210,
+      "depth": 20,
+      "link": "https://www.yes24.com/product/goods/80742923",
+      "spine": "https://image.yes24.com/goods/80742923/SIDE/L",
+      "spineRatio": 0.0525,
+      "spineHash": "55b04d68d49a0bf212379da0b0d644647f57d821",
+      "pagesChecked": true,
+      "aladinTried": false,
+      "aladinV": null,
+      "isbn": "9788936438036"
     }
   ]
 }
