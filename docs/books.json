@@ -1,6 +1,6 @@
 {
   "title": "나의 책장",
-  "updated": "2026-12-07T19:10:51.975Z",
+  "updated": "2026-12-07T22:01:57.442Z",
   "types": [
     "소설",
     "시",
@@ -455,17 +455,17 @@
       "title": "얼굴들",
       "author": "이동원",
       "type": "소설",
-      "reading": true,
+      "reading": false,
       "planned": false,
       "platforms": [
         "밀리"
       ],
-      "finished": null,
-      "rating": "★★★★☆",
+      "finished": "2026-12-07",
+      "rating": "★★★★★",
       "cover": "https://image.yes24.com/goods/167462931/L",
       "pages": 372,
       "start": "2026-11-28",
-      "end": null,
+      "end": "2026-12-07",
       "color": "#98c4d2",
       "tone": "#98c4d2",
       "colorVersion": 3,
