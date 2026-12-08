@@ -222,9 +222,8 @@ function textColor(hex) {
 
 // 책 한 권의 책등 모양: 실제 크기(mm) → 쪽수 → 임의값 순으로 결정
 // 책 두께(mm): 서점 두께 → 쪽수로 추정
-// 책 두께(mm): 쪽수 기준(1쪽≈0.051mm + 표지 1.7mm)으로 통일해서 책등 폭만 봐도 쪽수를 가늠할 수 있게
-// (책등 이미지 40권의 실제 비율에 최소제곱으로 맞춘 값이라 이미지가 평균적으로 늘거나 줄지 않음)
-const thickMm = (b) => (b.pages ? b.pages * 0.051 + 1.7 : b.depth || 0);
+// 책 두께(mm): 1쪽 = 0.05mm(0.005cm), 표지 두께는 따로 더하지 않음 → 책등 폭이 쪽수에 정비례
+const thickMm = (b) => (b.pages ? b.pages * 0.05 : b.depth || 0);
 function spineOf(b) {
   const h = hash(b.id || b.title);
   const height = b.height ? b.height * 0.95 : 190 + (h % 40);
@@ -237,7 +236,8 @@ function spineOf(b) {
   const drawn = mm ? mm * pxPerMm : 24 + (h % 14);
   return {
     real,
-    w: Math.round(Math.min(72, Math.max(12, real && !b.pages ? H * b.spineRatio : drawn))),
+    // 최소 폭: 이미지 책등 8px, 글자를 써야 하는 그린 책등 12px
+    w: Math.round(Math.min(72, Math.max(real ? 8 : 12, real && !b.pages ? H * b.spineRatio : drawn))),
     h: H,
     bg, fg: textColor(bg), bands: h % 3, h0: h,
   };
