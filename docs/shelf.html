@@ -222,8 +222,9 @@ function textColor(hex) {
 
 // 책 한 권의 책등 모양: 실제 크기(mm) → 쪽수 → 임의값 순으로 결정
 // 책 두께(mm): 서점 두께 → 쪽수로 추정
-// 책 두께(mm): 1쪽 = 0.05mm(0.005cm), 표지 두께는 따로 더하지 않음 → 책등 폭이 쪽수에 정비례
-const thickMm = (b) => (b.pages ? b.pages * 0.05 : b.depth || 0);
+// 책 두께(mm): 1쪽 = 0.056mm(0.0056cm), 표지 두께는 따로 더하지 않음 → 책등 폭이 쪽수에 정비례
+// (책등 이미지 46권 기준: 오차 최소 0.055와 이미지 비율 일치 0.057의 중간)
+const thickMm = (b) => (b.pages ? b.pages * 0.056 : b.depth || 0);
 function spineOf(b) {
   const h = hash(b.id || b.title);
   const height = b.height ? b.height * 0.95 : 190 + (h % 40);
