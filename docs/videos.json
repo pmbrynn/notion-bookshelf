@@ -1,6 +1,6 @@
 {
   "title": "나의 진열대",
-  "updated": "2026-12-09T06:37:26.297Z",
+  "updated": "2026-12-09T06:38:15.649Z",
   "types": [
     "영화",
     "드라마",
@@ -169,6 +169,24 @@
       "start": "2026-11-29",
       "finished": "2026-12-09",
       "tone": "#cab19e",
+      "colorVersion": 3
+    },
+    {
+      "id": "4311d642-b35c-80c9-960b-ed86258decb6",
+      "url": "https://app.notion.com/p/4311d642b35c80c9960bed86258decb6",
+      "title": "슬램덩크",
+      "type": "애니메이션",
+      "creator": "西沢信孝, 明比正行",
+      "watching": true,
+      "planned": false,
+      "platforms": [
+        "라프텔"
+      ],
+      "rating": "",
+      "cover": "https://image.tmdb.org/t/p/w500/jabve6ukmlej2TQu2Q7DOm01DUk.jpg",
+      "start": "2026-12-08",
+      "finished": null,
+      "tone": "#903f32",
       "colorVersion": 3
     }
   ]
