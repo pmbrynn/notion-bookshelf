@@ -1,6 +1,6 @@
 {
   "title": "나의 책장",
-  "updated": "2026-12-11T01:37:30.245Z",
+  "updated": "2026-12-11T03:51:40.282Z",
   "types": [
     "소설",
     "시",
@@ -1693,17 +1693,17 @@
       "title": "1020 극우가 온다",
       "author": "정민철",
       "type": "사회과학",
-      "reading": true,
+      "reading": false,
       "planned": false,
       "platforms": [
         "밀리"
       ],
-      "finished": null,
+      "finished": "2026-12-10",
       "rating": "★★★★★",
       "cover": "https://image.yes24.com/goods/184397869/L",
       "pages": 312,
       "start": "2026-12-05",
-      "end": null,
+      "end": "2026-12-10",
       "color": "#b1bcc6",
       "tone": "#b1bcc6",
       "colorVersion": 3,
