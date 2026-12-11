@@ -1,6 +1,6 @@
 {
   "title": "나의 책장",
-  "updated": "2026-12-11T16:35:49.931Z",
+  "updated": "2026-12-11T16:44:20.853Z",
   "types": [
     "소설",
     "시",
@@ -1717,6 +1717,37 @@
       "aladinTried": false,
       "aladinV": null,
       "isbn": "9791169851978"
+    },
+    {
+      "id": "4331d642-b35c-80b7-97d8-d0771870a8c4",
+      "url": "https://app.notion.com/p/4331d642b35c80b797d8d0771870a8c4",
+      "title": "대한민국은 왜 무너지는가",
+      "author": "정병석",
+      "type": "사회과학",
+      "reading": true,
+      "planned": false,
+      "platforms": [
+        "밀리"
+      ],
+      "finished": null,
+      "rating": "★★★★★",
+      "cover": "https://image.yes24.com/goods/96565467/L",
+      "pages": 276,
+      "start": "2026-12-11",
+      "end": null,
+      "color": "#12428c",
+      "tone": "#12428c",
+      "colorVersion": 3,
+      "height": 215,
+      "depth": 15,
+      "link": "https://www.yes24.com/product/goods/96565467",
+      "spine": "https://image.aladin.co.kr/product/25965/59/spineflip/K862737124_d.jpg",
+      "spineRatio": 0.0659,
+      "spineHash": "7127dbea74d6fdc5ddb90977435aa68ab63e9bef",
+      "pagesChecked": true,
+      "aladinTried": true,
+      "aladinV": 2,
+      "isbn": "9791164842124"
     }
   ]
 }
