@@ -1,6 +1,6 @@
 {
   "title": "나의 책장",
-  "updated": "2026-12-16T01:15:40.520Z",
+  "updated": "2026-12-16T02:03:48.952Z",
   "types": [
     "소설",
     "시",
@@ -1748,6 +1748,35 @@
       "aladinTried": true,
       "aladinV": 2,
       "isbn": "9791164842124"
+    },
+    {
+      "id": "4381d642-b35c-80f2-b47a-c5a017b48cd6",
+      "url": "https://app.notion.com/p/4381d642b35c80f2b47ac5a017b48cd6",
+      "title": "오늘도 행복을 구워냅니다",
+      "author": "김나을",
+      "type": "소설",
+      "reading": true,
+      "planned": false,
+      "platforms": [],
+      "finished": null,
+      "rating": "",
+      "cover": "https://image.yes24.com/goods/167645244/L",
+      "pages": 396,
+      "start": "2026-12-15",
+      "end": null,
+      "color": "#f5e488",
+      "tone": "#f5e488",
+      "colorVersion": 3,
+      "height": 200,
+      "depth": 22,
+      "link": "https://www.yes24.com/product/goods/167645244",
+      "spine": "https://image.yes24.com/goods/167645244/SIDE/L",
+      "spineRatio": 0.1025,
+      "spineHash": "ab9aeb95de51cf6838caf258660417896670ccfc",
+      "pagesChecked": true,
+      "aladinTried": false,
+      "aladinV": null,
+      "isbn": "9791175770478"
     }
   ]
 }
