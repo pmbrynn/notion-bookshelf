@@ -1,6 +1,6 @@
 {
   "title": "나의 진열대",
-  "updated": "2026-12-22T21:38:06.518Z",
+  "updated": "2026-12-22T23:33:09.429Z",
   "types": [
     "영화",
     "드라마",
@@ -195,13 +195,15 @@
       "title": "Manifest",
       "type": "드라마",
       "creator": "Jeff Rake",
-      "watching": true,
+      "watching": false,
       "planned": false,
-      "platforms": [],
-      "rating": "",
+      "platforms": [
+        "넷플릭스"
+      ],
+      "rating": "★★★★★",
       "cover": "https://image.tmdb.org/t/p/w500/uvCI5jOgqT3jLmUzFcYHQ35OJvQ.jpg",
       "start": "2026-12-18",
-      "finished": null,
+      "finished": "2026-12-22",
       "tone": "#456275",
       "colorVersion": 3
     }
