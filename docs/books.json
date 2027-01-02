@@ -1,6 +1,6 @@
 {
   "title": "나의 책장",
-  "updated": "2027-01-02T09:38:58.501Z",
+  "updated": "2027-01-02T10:10:33.032Z",
   "types": [
     "소설",
     "시",
@@ -1792,22 +1792,22 @@
       "finished": null,
       "rating": "★★★★★",
       "cover": "https://image.yes24.com/goods/202700967/L",
-      "pages": 448,
+      "pages": 400,
       "start": "2026-12-31",
       "end": null,
       "color": "#dbc8dd",
       "tone": "#dbc8dd",
       "colorVersion": 3,
-      "height": 210,
+      "height": 203,
       "depth": 30,
-      "link": "https://www.yes24.com/product/goods/202700967",
-      "spine": "https://image.yes24.com/goods/202700967/SIDE/L",
-      "spineRatio": 0.1375,
-      "spineHash": "6536af7eafcbde07a387ff6071b77be6ae573a7d",
+      "link": "https://www.yes24.com/product/goods/105775371",
+      "spine": "https://image.yes24.com/goods/105775371/SIDE/L",
+      "spineRatio": 0.105,
+      "spineHash": "2223e61e7a8861f4f343268d64c34cf5706b5828",
       "pagesChecked": true,
       "aladinTried": false,
       "aladinV": null,
-      "isbn": "9791130683973"
+      "isbn": "9791130679365"
     }
   ]
 }
